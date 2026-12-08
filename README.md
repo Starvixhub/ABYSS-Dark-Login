@@ -63,7 +63,8 @@ The project can also be deployed using GitHub Pages.
 
 ## 🌐 Live Demo
 
-- 🌐 **GitHub Pages:** https://starvixhub.github.io/ABYSS-Dark/
+- [🌐 GitHub Pages](https://starvixhub.github.io/ABYSS-Dark/)
+- [🎨 CodePen](https://codepen.io/editor/sinarezaei/pen/01a0e478-c0cc-7531-bc13-5aa8fac85e26)
 
 ## 📄 License
 
